@@ -1,5 +1,5 @@
 <details>
-# <summary>Home</summary>
+<summary>Home</summary>
 
 - [Introduction](https://github.com/TraxDinosaur/MysticWizardBot/wiki#introduction)
 - [Pages](https://github.com/TraxDinosaur/MysticWizardBot/wiki#pages)
