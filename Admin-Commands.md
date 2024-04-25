@@ -35,4 +35,4 @@ Bot: @mischiefmaker has been banned from the group for violating community guide
 
 ---
 
-**Navigation**: [← Previous Page](link) | [Main Page](link) | [Next Page →](link)
+**Navigation**: [← Previous Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Interaction) | [Main Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki) | [Next Page →](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Usage)
