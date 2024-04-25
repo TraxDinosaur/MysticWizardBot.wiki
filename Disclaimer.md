@@ -29,4 +29,4 @@ Admin: Attention all users! Please be reminded to adhere to the community guidel
 
 ---
 
-**Navigation**: [← Previous Page](link) | [Main Page](link)
+**Navigation**: [← Previous Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Disclaimer) | [Main Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki)
