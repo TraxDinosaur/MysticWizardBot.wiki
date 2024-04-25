@@ -33,4 +33,4 @@ Bot: The Marauder's Map is a magical document that reveals a detailed layout of 
 
 ---
 
-**Navigation**: [← Previous Page](link) | [Main Page](link) | [Next Page →](link)
+**Navigation**: [← Previous Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Information) | [Main Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki) | [Next Page →](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Admin-Commands)
