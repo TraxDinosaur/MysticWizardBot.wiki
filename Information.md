@@ -37,4 +37,4 @@ Effect: Disarms opponent, causing their wand to fly out of their hand.
 
 ---
 
-**Navigation**: [← Previous Page](link) | [Main Page](link) | [Next Page →](link)
+**Navigation**: [← Previous Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Sorting) | [Main Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki) | [Next Page →](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Interaction)
