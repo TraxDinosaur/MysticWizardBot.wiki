@@ -13,14 +13,14 @@ Use this wiki as your magical handbook to learn about the bot's features, comman
 
 ### Pages
 
-1. [Introduction](link)
-2. [Sorting](link)
-3. [Information](link)
-4. [Interaction](link)
-5. [Admin Commands](link)
-6. [Usage](link)
-7. [Disclaimer](link)
-8. [Credits](link)
+1. [Introduction](https://github.com/TraxDinosaur/MysticWizardBot/wiki)
+2. [Sorting](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Sorting)
+3. [Information](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Information)
+4. [Interaction](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Interaction)
+5. [Admin Commands](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Admin-Commands)
+6. [Usage](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Usage)
+7. [Disclaimer](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Disclaimer)
+8. [Credits](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Credits)
 
 ### Getting Started
 
