@@ -30,4 +30,4 @@ Bot: You have been sorted into Gryffindor House! 🦁 Courageous and brave, you'
 
 ---
 
-**Navigation**: [← Main Page](link) | [Next Page →](link)
+**Navigation**: [← Main Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki) | [Next Page →](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Information)
