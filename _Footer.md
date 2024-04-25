@@ -1,0 +1,1 @@
+© 2024 TraxDinosaur. All rights reserved. HogwartsMagic Bot is not affiliated with or endorsed by J.K. Rowling, Warner Bros, or any associated parties. This bot is created for entertainment purposes within the Telegram platform.
