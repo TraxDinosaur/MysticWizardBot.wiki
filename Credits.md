@@ -25,4 +25,4 @@ Bot Creator: HogwartsMagic Bot is proudly created by TraxDinosaur, a dedicated f
 
 ---
 
-**Navigation**: [← Previous Page](link) | [Main Page](link)
+**Navigation**: [← Previous Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Disclaimer) | [Main Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki)
