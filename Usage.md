@@ -31,4 +31,4 @@ Bot: You have been sorted into Ravenclaw House! 🦅 Wise and witty, you'll find
 
 ---
 
-**Navigation**: [← Previous Page](link) | [Main Page](link) | [Next Page →](link)
+**Navigation**: [← Previous Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Admin-Commands) | [Main Page](https://github.com/TraxDinosaur/MysticWizardBot/wiki) | [Next Page →](https://github.com/TraxDinosaur/MysticWizardBot/wiki/Disclaimer)
