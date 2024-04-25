@@ -6,7 +6,7 @@ HogwartsMagic Bot would not be possible without the dedication, creativity, and 
 
 #### Bot Creator
 
-- [Your Name](https://github.com/TraxDinosaur): Creator and developer of HogwartsMagic Bot, bringing the wizarding world to Telegram users everywhere.
+- [TraxDinosaur](https://github.com/TraxDinosaur): Creator and developer of HogwartsMagic Bot, bringing the wizarding world to Telegram users everywhere.
 
 #### Special Thanks
 
